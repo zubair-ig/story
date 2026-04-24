@@ -1,1 +1,1 @@
-This is a text file named chapter2
+This is a text file named chapter2 and it contains non sense.
